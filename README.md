@@ -3,7 +3,7 @@
 這個頁面可對 `ccit/iot/led` 發送 `on` / `off`，並會監聽同一個 topic 來顯示燈泡亮/暗。
 
 ## 連線資訊
-- Broker (WebSocket): `wss://test.mosquitto.org:8081`
+- Broker (WebSocket): `wss://broker.hivemq.com:8884/mqtt`
 - Topic: `ccit/iot/led`
 
 > 瀏覽器不支援直接使用 `mqtt://`，因此網頁採用等效的 `wss://` 連線。

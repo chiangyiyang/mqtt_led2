@@ -183,7 +183,7 @@
     <main class="card">
       <h1>CCIT LED 控制面板</h1>
       <p class="sub">
-        Broker: <code>wss://test.mosquitto.org:8081</code><br />
+        Broker: <code>wss://broker.hivemq.com:8884/mqtt</code><br />
         Topic: <code>ccit/iot/led</code>
       </p>
 
@@ -209,7 +209,7 @@
 
     <script src="https://cdn.jsdelivr.net/npm/mqtt@5.0.5/dist/mqtt.min.js"></script>
     <script>
-      const BROKER_URL = "wss://test.mosquitto.org:8081";
+      const BROKER_URL = "wss://broker.hivemq.com:8884/mqtt";
       const TOPIC = "ccit/iot/led";
 
       const statusDot = document.getElementById("statusDot");
